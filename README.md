@@ -18,7 +18,7 @@ TypeScript · Next.js · Supabase · Vercel · OpenAI · Anthropic · Perplexity
 
 #### Links
 
-🌐 [zelova.ai](https://zelova.ai) — product
+🌐 [zelova.ai](https://zelova.ai)
 💼 [LinkedIn](https://www.linkedin.com/in/davidbergey/)
 ✉️ david@zelova.ai
 
