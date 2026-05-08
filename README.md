@@ -1,16 +1,27 @@
-## Hi there 👋
+### David Bergey
 
-<!--
-**BDTVCorp/BDTVCorp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder @ Zelova · Building AI-powered career strategy for senior professionals.
 
-Here are some ideas to get you started:
+15 years scaling commercial teams in SaaS and MedTech across 18 countries.
+Made redundant January 2026. Started building Zelova soon after.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### What I'm shipping
+
+Zelova v1.0 is live. Solo build on a 6-AI-agent stack.
+10+ active private beta users. 27 stealth waitlist. 430+ newsletter subscribers.
+
+#### Stack
+
+TypeScript · Next.js · Supabase · Vercel · OpenAI · Anthropic · Perplexity
+
+#### Links
+
+🌐 [zelova.ai](https://zelova.ai) — product
+💼 [LinkedIn](https://www.linkedin.com/in/davidbergey/)
+✉️ david@zelova.ai
+
+---
+
+*Currently building solo, AI-augmented, shipping fast.*
