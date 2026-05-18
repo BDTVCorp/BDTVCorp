@@ -10,7 +10,7 @@ Made redundant January 2026. Started building Zelova soon after.
 #### What I'm shipping
 
 Zelova v1.0 is live. Solo build on a 6-AI-agent stack.
-10+ active private beta users. 27 stealth waitlist. 430+ newsletter subscribers.
+10+ active private beta users. 27 stealth waitlist. 440+ newsletter subscribers.
 
 #### Stack
 
